@@ -120,7 +120,7 @@ O sistema permite alterar o status da ocorrência e informar um resultado e uma 
 
 ### Itens
 
-É possível incluir itens na ocorrência com informações de produto, descrição, quantidade e valores.
+É possível incluir itens na ocorrência com informações de produto, descrição, quantidade e valores. Na edição e na remoção de itens, o sistema identifica cada item pela posição na lista.
 
 ### Evidências
 
